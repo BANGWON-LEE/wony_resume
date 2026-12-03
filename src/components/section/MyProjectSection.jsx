@@ -11,94 +11,39 @@ export default function MyProjectSection() {
       <div className="content_block">
         <div className="content_block_title">
           <TextDoHyeonSmallTitle>
-            <h2 className="text_dohyeon_small_title_inner">my stock chart</h2>
+            <h2 className="text_dohyeon_small_title_inner">
+              논워터 홈페이지
+            </h2>
           </TextDoHyeonSmallTitle>
-          <p className="skill_text small_size">
-            개인 프로젝트 <br /> 2026.07.04 ~ 진행 중
-          </p>
-          <p className="skill_text small_size">
-            typescript, react, vite, chart.js, <br />
-            chartjs-chart-financial, zustand, <br />
-            tailwind CSS, fastify, websocket, KIS api
-          </p>
-          <p className="my_info_box_inner">
-            <a
-              className="click_text"
-              // href="https://github.com/BANGWON-LEE/react-calendar-w-design"
-              href="https://github.com/BANGWON-LEE/wony_stock_chart"
-              target="_blank"
-            >
-              github
-            </a>
-            <a
-              href="https://github.com/BANGWON-LEE/wony_stock_chart"
-              target="_blank"
-              className="click_dir"
-            >
-              click!
-            </a>
-          </p>
-          <p className="my_info_box_inner">
-            <a
-              className="click_text"
-              // href="https://github.com/BANGWON-LEE/react-calendar-w-design"
-              href="https://wony-stock-chart-frontend-ten.vercel.app"
-              target="_blank"
-            >
-              link
-            </a>
-            <a
-              href="https://wony-stock-chart-frontend-ten.vercel.app"
-              target="_blank"
-              className="click_dir"
-            >
-              click!
-            </a>
-          </p>
+          <p className="skill_text small_size">Next.js, Tailwind CSS</p>
         </div>
         <div className="content_block_content">
           <article className="project_card">
             <div className="project_body">
               <TextBlackHanSansContent>
                 <div className="text_box">
-                  <p>차트 UI 중심의 주식 시장 대시보드, 개인 프로젝트입니다.</p>
+                  <p>개발 · 디자인 캔버스 기반 반응형 스타일 설계</p>
                   <ul className="text_box_ul">
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        React 19, TypeScript, Vite 기반 주식 시장 대시보드
-                        프론트엔드와 Fastify 백엔드로 구성된 모노레포 프로젝트
+                        컴포넌트마다 반복되던 calc() 기반 스타일 계산식을 CSS 변수와
+                        커스텀 Tailwind CSS 플러그인으로 추상화하여 반응형 계산 로직을 중앙화.
                       </span>
                     </li>
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        이전에 만든 공용 차트 컴포넌트 구조를 my stock chart에
-                        적용해 line, bar, candlestick, combo 차트를 공통 API로
-                        렌더링하고, row/map 입력 데이터를 공통 차트 모델로
-                        정규화
+                        viewport 너비·높이 비율과 clamp()를 이용한 스케일 정책을 설계하여
+                        1920×1080, 2560×1600 두 디자인 캔버스에 대응.
                       </span>
                     </li>
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        Upbit chart에서 작업했던 휠 이벤트 기반 차트 이동 경험을
-                        적용해, 캔들 차트의 표시 구간을 상태로 관리하고 휠
-                        동작에 따라 차트 pan UX 구현
-                      </span>
-                    </li>
-                    <li className="content_li">
-                      <span>•</span>
-                      <span>
-                        KIS 국내 주식 시세, 시가총액 랭킹, 1분/일/주/월/년 캔들
-                        데이터를 조회하는 API 라우트와 응답 변환 구조 작성
-                      </span>
-                    </li>
-                    <li className="content_li">
-                      <span>•</span>
-                      <span>
-                        디자인 토큰 패키지를 분리해 primitive, semantic,
-                        component 토큰을 CSS 변수와 TypeScript 타입으로 빌드
+                        디자인 시안의 px 값을 직접 입력하는 선언적 클래스(w-base-[360] 등)를
+                        구현하고, 크기·간격·타이포그래피·중앙 배치 등 15종 유틸리티 패턴을
+                        공통화하여 코드 가독성과 변경 용이성 개선.
                       </span>
                     </li>
                   </ul>
@@ -106,19 +51,29 @@ export default function MyProjectSection() {
               </TextBlackHanSansContent>
             </div>
             <div
-              className="project_media_list"
-              aria-label="my stock chart 프로젝트 이미지 영역"
+              className="project_media_list project_media_list_nonnwater"
+              aria-label="논워터 프로젝트 이미지 영역"
             >
-              <div className="project_media">
-                <img
-                  src="/assets/my%20stock%20chart/my_stock_chart_img.png"
-                  alt="my stock chart 대시보드 화면"
-                />
+              <div className="project_media_desktop">
+                <div className="project_media">
+                  <img
+                    src="/assets/nonnwater/desktop-overview.png"
+                    alt="논워터 데스크톱 프로젝트 목록 화면"
+                  />
+                </div>
+                <div className="project_media">
+                  <img
+                    src="/assets/nonnwater/desktop-detail.png"
+                    alt="논워터 데스크톱 프로젝트 상세 화면"
+                  />
+                </div>
               </div>
-              <div className="project_media">
+              <div className="project_media project_media_portrait">
                 <img
-                  src="/assets/my%20stock%20chart/my_stock_chart_chart-move.gif"
-                  alt="my stock chart 휠 동작 차트 이동 화면"
+                  src="/assets/nonnwater/mobile-detail.png"
+                  width={396}
+                  height={871}
+                  alt="논워터 모바일 프로젝트 상세 화면"
                 />
               </div>
             </div>
