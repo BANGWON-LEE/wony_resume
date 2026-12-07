@@ -11,16 +11,16 @@ export default function MyProjectSection() {
       <div className="content_block">
         <div className="content_block_title">
           <TextDoHyeonSmallTitle>
-            <h2 className="text_dohyeon_small_title_inner">
-              논워터 홈페이지
-            </h2>
+            <h2 className="text_dohyeon_small_title_inner">논워터 홈페이지</h2>
           </TextDoHyeonSmallTitle>
           <p className="skill_text small_size">
-            PC · 2026.07.17 ~ 2026.10.09 (84일, 약 3개월)
+            PC · 2026.07.17 ~ 2026.10.09
             <br />
-            모바일 반응형 · 2026.10.11 ~ 2026.10.27 (16일, 약 2주)
+            모바일 반응형 · 2026.10.11 ~ 2026.10.27
           </p>
-          <p className="skill_text small_size">Next.js, Firebase, Tailwind CSS</p>
+          <p className="skill_text small_size">
+            Next.js, Firebase, Tailwind CSS
+          </p>
         </div>
         <div className="content_block_content">
           <article className="project_card">
@@ -32,22 +32,24 @@ export default function MyProjectSection() {
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        컴포넌트마다 반복되던 calc() 기반 스타일 계산식을 CSS 변수와
-                        커스텀 Tailwind CSS 플러그인으로 추상화하여 반응형 계산 로직을 중앙화.
+                        컴포넌트마다 반복되던 calc() 기반 스타일 계산식을 CSS
+                        변수와 커스텀 Tailwind CSS 플러그인으로 추상화하여
+                        반응형 계산 로직을 중앙화.
                       </span>
                     </li>
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        viewport 너비·높이 비율과 clamp()를 이용한 스케일 정책을 설계하여
-                        1920×1080, 2560×1600 두 디자인 캔버스에 대응.
+                        viewport 너비·높이 비율과 clamp()를 이용한 스케일 정책을
+                        설계하여 1920×1080, 2560×1600 두 디자인 캔버스에 대응.
                       </span>
                     </li>
                     <li className="content_li">
                       <span>•</span>
                       <span>
-                        디자인 시안의 px 값을 직접 입력하는 선언적 클래스(w-base-[360] 등)를
-                        구현하고, 크기·간격·타이포그래피·중앙 배치 등 15종 유틸리티 패턴을
+                        디자인 시안의 px 값을 직접 입력하는 선언적
+                        클래스(w-base-[360] 등)를 구현하고,
+                        크기·간격·타이포그래피·중앙 배치 등 15종 유틸리티 패턴을
                         공통화하여 코드 가독성과 변경 용이성 개선.
                       </span>
                     </li>
