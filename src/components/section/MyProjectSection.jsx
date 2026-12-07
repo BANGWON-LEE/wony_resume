@@ -15,6 +15,11 @@ export default function MyProjectSection() {
               논워터 홈페이지
             </h2>
           </TextDoHyeonSmallTitle>
+          <p className="skill_text small_size">
+            PC · 2026.07.17 ~ 2026.10.09 (84일, 약 3개월)
+            <br />
+            모바일 반응형 · 2026.10.11 ~ 2026.10.27 (16일, 약 2주)
+          </p>
           <p className="skill_text small_size">Next.js, Firebase, Tailwind CSS</p>
         </div>
         <div className="content_block_content">
