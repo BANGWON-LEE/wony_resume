@@ -15,7 +15,7 @@ export default function MyProjectSection() {
               논워터 홈페이지
             </h2>
           </TextDoHyeonSmallTitle>
-          <p className="skill_text small_size">Next.js, Tailwind CSS</p>
+          <p className="skill_text small_size">Next.js, Firebase, Tailwind CSS</p>
         </div>
         <div className="content_block_content">
           <article className="project_card">
